@@ -706,6 +706,8 @@ below.
 
 .. autofunction:: get_rj45_models
 
+.. currentmodule:: None
+
 
 embodichain.extensions.robots.i2rt.yam
 --------------------------------------
