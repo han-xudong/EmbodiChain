@@ -8,14 +8,16 @@ supported UR models share one family page and configuration class.
 .. list-table::
    :class: robot-catalog
    :header-rows: 1
-   :widths: 24 25 51
+   :widths: 30 32 38
 
-   * - Robot
+   * - Model
+     - Catalog ID
      - Configuration class
-     - Current coverage
-   * - :doc:`UR family <ur_robot>`
+   * - :doc:`UR3, UR5, UR10 and e variants <ur_robot>`
+     - ``URRobot``
      - ``URRobotCfg``
-     - UR3, UR3e, UR5, UR5e, UR10, and UR10e with analytic IK.
+
+UR3, UR3e, UR5, UR5e, UR10 and UR10e share the analytic IK solver.
 
 .. toctree::
    :maxdepth: 1

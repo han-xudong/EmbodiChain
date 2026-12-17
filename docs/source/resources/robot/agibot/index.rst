@@ -7,17 +7,20 @@ Official AgiBot robot configurations live in the
 .. list-table::
    :class: robot-catalog
    :header-rows: 1
-   :widths: 24 25 51
+   :widths: 30 32 38
 
-   * - Robot
+   * - Model
+     - Catalog ID
      - Configuration class
-     - Current coverage
-   * - :doc:`AgiBot G1 <g1>`
+   * - :doc:`G1 <g1>`
+     - ``AgibotG1``
      - ``AgibotG1Cfg``
-     - Dual 7-DOF arms and closed-chain grippers.
-   * - :doc:`AgiBot G2 <g2>`
+   * - :doc:`G2 <g2>`
+     - ``AgibotG2``
      - ``AgibotG2Cfg``
-     - Dual 7-DOF CRS arms, OmniPicker grippers and explicit chassis joint control.
+
+G1 has two seven-axis arms and closed-chain grippers. G2 adds explicit chassis
+joint control and uses CRS arms and OmniPicker grippers.
 
 .. toctree::
    :maxdepth: 1

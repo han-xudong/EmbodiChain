@@ -7,17 +7,20 @@ DexForce robot configurations live in the
 .. list-table::
    :class: robot-catalog
    :header-rows: 1
-   :widths: 24 25 51
+   :widths: 30 32 38
 
-   * - Robot
+   * - Model
+     - Catalog ID
      - Configuration class
-     - Current coverage
-   * - :doc:`DexForce H1 <h1>`
+   * - :doc:`H1 <h1>`
+     - ``DexforceH1``
      - ``DexforceH1Cfg``
-     - Bipedal humanoid with 31 controlled joints and numerical wrist FK/IK.
-   * - :doc:`Dexforce W1 <w1>`
+   * - :doc:`W1 <w1>`
+     - ``DexforceW1``
      - ``DexforceW1Cfg``
-     - Dual 7-DOF arms, versioned assets, and optional hands and grippers.
+
+H1 exposes 31 controlled joints and numerical wrist FK and IK. W1 has two
+seven-axis arms, versioned assets and optional hands and grippers.
 
 .. toctree::
    :maxdepth: 1

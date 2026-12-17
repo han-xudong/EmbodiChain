@@ -8,20 +8,24 @@ presets covering seven model configurations.
 .. list-table::
    :class: robot-catalog
    :header-rows: 1
-   :widths: 26 30 44
+   :widths: 30 32 38
 
    * - Model
      - Catalog ID
-     - Variants
+     - Configuration class
    * - :doc:`Roboto Origin <rpo>`
      - ``RoboPartyRPO``
-     - 23-joint humanoid
+     - ``RoboPartyRPOCfg``
    * - :doc:`RP1 <rp1>`
      - ``RoboPartyRP1``
-     - ``28dof``, ``24dof``, ``hand``, ``hand_fixed``
+     - ``RoboPartyRP1Cfg``
    * - :doc:`RP Hand <rp_hand>`
      - ``RoboPartyRPHand``
-     - Standalone ``left`` and ``right`` hands
+     - ``RoboPartyRPHandCfg``
+
+Roboto Origin has 23 controlled joints. RP1 supports ``28dof``, ``24dof``,
+``hand`` and ``hand_fixed``. RP Hand supports the ``left`` and ``right``
+variants.
 
 .. toctree::
    :maxdepth: 1

@@ -8,14 +8,16 @@ unknown in the robot catalog.
 .. list-table::
    :class: robot-catalog
    :header-rows: 1
-   :widths: 24 25 51
+   :widths: 30 32 38
 
-   * - Robot
+   * - Model
+     - Catalog ID
      - Configuration class
-     - Current coverage
    * - :doc:`Aloha Mini 2 Pro <aloha_mini>`
+     - ``AlohaMini``
      - ``AlohaMiniCfg``
-     - Mobile dual-arm platform with torso, arms, and grippers.
+
+The mobile platform exposes the torso, both arms and the grippers.
 
 .. toctree::
    :maxdepth: 1

@@ -8,13 +8,17 @@ downloads and render previews.
 .. list-table::
    :class: robot-catalog
    :header-rows: 1
+   :widths: 30 32 38
 
    * - Model
      - Catalog ID
+     - Configuration class
    * - :doc:`Tianyi 2.0 Pro <tianyi2_pro>`
      - ``XHumanoidTianyi2Pro``
+     - ``XHumanoidTianyi2ProCfg``
    * - :doc:`Tiangong 3.0 V3 <tiangong3>`
      - ``XHumanoidTiangong3``
+     - ``XHumanoidTiangong3Cfg``
 
 Each archive contains the default URDF, GLBs with embedded PBR materials,
 source STL colliders, and a provenance manifest. The materials approximate

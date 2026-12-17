@@ -8,14 +8,16 @@ retargeting capability.
 .. list-table::
    :class: robot-catalog
    :header-rows: 1
-   :widths: 30 25 45
+   :widths: 30 32 38
 
    * - Model
-     - Interface
-     - Coverage
+     - Catalog ID
+     - Configuration class
    * - :doc:`Wuji Hand <hand>`
+     - ``WujiHand``
      - ``WujiHandCfg``
-     - Fixed-base left/right hand; 20 independent source joints.
+
+Both the left and right hands use a fixed base and expose 20 independent joints.
 
 .. toctree::
    :maxdepth: 1

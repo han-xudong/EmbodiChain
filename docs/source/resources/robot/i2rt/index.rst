@@ -7,14 +7,17 @@ Official I2RT robot configurations live in the
 .. list-table::
    :class: robot-catalog
    :header-rows: 1
-   :widths: 24 25 51
+   :widths: 30 32 38
 
-   * - Robot
+   * - Model
+     - Catalog ID
      - Configuration class
-     - Current coverage
-   * - :doc:`YAM dual arms <yam>`
+   * - :doc:`YAM <yam>`
+     - ``YamI2rt``
      - ``YamI2rtCfg``
-     - Two six-joint arms, four independent finger joints and per-arm numerical FK/IK.
+
+YAM provides two six-axis arms with separate numerical FK and IK chains and four
+independent finger joints.
 
 .. toctree::
    :maxdepth: 1

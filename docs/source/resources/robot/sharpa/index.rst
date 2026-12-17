@@ -8,14 +8,16 @@ retargeting capability.
 .. list-table::
    :class: robot-catalog
    :header-rows: 1
-   :widths: 30 25 45
+   :widths: 30 32 38
 
    * - Model
-     - Interface
-     - Coverage
-   * - :doc:`Sharpa Wave 01 <wave>`
+     - Catalog ID
+     - Configuration class
+   * - :doc:`Wave 01 <wave>`
+     - ``SharpaWave``
      - ``SharpaWaveCfg``
-     - Fixed-base left/right hand; 22 independent source joints.
+
+Wave 01 has 22 independent joints. Both hand variants use a fixed base.
 
 .. toctree::
    :maxdepth: 1

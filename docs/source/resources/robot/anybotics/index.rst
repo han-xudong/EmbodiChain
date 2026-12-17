@@ -7,14 +7,17 @@ Robot configurations for ANYbotics live in the
 .. list-table::
    :class: robot-catalog
    :header-rows: 1
-   :widths: 24 25 51
+   :widths: 30 32 38
 
-   * - Robot
+   * - Model
+     - Catalog ID
      - Configuration class
-     - Current coverage
-   * - :doc:`ANYmal-C <anymal_c>`
+   * - :doc:`ANYmal C <anymal_c>`
+     - ``ANYmalC``
      - ``ANYmalCCfg``
-     - Twelve-joint floating-base quadruped with simulation PD defaults.
+
+The floating-base quadruped has twelve controlled joints and simulation PD
+defaults.
 
 .. toctree::
    :maxdepth: 1

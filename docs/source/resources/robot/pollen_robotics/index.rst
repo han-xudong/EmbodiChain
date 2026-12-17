@@ -7,14 +7,17 @@ Robot configurations for Pollen Robotics live in the
 .. list-table::
    :class: robot-catalog
    :header-rows: 1
-   :widths: 24 25 51
+   :widths: 30 32 38
 
-   * - Robot
+   * - Model
+     - Catalog ID
      - Configuration class
-     - Current coverage
    * - :doc:`MicroDuck <microduck>`
+     - ``MicroDuck``
      - ``MicroDuckCfg``
-     - Fourteen-joint floating-base biped with simulation PD defaults.
+
+MicroDuck is a floating-base biped with fourteen controlled joints and
+simulation PD defaults.
 
 .. toctree::
    :maxdepth: 1

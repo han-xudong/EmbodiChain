@@ -7,14 +7,17 @@ Official Flexiv robot configurations live in the
 .. list-table::
    :class: robot-catalog
    :header-rows: 1
-   :widths: 24 25 51
+   :widths: 30 32 38
 
-   * - Robot
+   * - Model
+     - Catalog ID
      - Configuration class
-     - Current coverage
-   * - :doc:`Flexiv Rizon 4S <rizon4s>`
+   * - :doc:`Rizon 4S <rizon4s>`
+     - ``FlexivRizon4S``
      - ``FlexivRizon4SCfg``
-     - Seven-axis bare arm with Warp RR IK on CPU/CUDA and published Flexiv simulation dynamics.
+
+Rizon 4S is a seven-axis bare arm with published simulation dynamics and Warp RR
+IK on CPU and CUDA.
 
 .. toctree::
    :maxdepth: 1

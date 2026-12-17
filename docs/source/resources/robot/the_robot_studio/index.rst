@@ -7,14 +7,17 @@ Robot configurations for The Robot Studio live in the
 .. list-table::
    :class: robot-catalog
    :header-rows: 1
-   :widths: 24 25 51
+   :widths: 30 32 38
 
-   * - Robot
+   * - Model
+     - Catalog ID
      - Configuration class
-     - Current coverage
    * - :doc:`SO101 Follower <so101>`
+     - ``SO101Follower``
      - ``SO101FollowerCfg``
-     - Five-axis follower arm and actuated jaw with official simulation dynamics.
+
+The follower arm has five axes, an actuated jaw and official simulation
+dynamics.
 
 .. toctree::
    :maxdepth: 1
