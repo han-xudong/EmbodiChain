@@ -21,9 +21,9 @@ Official configurations provide the existing ``RobotCfg.from_dict()`` and
 ``embodichain.extensions.robots`` and generic dual-arm helpers from
 ``embodichain.lab.sim.robots``. Concrete configuration modules follow vendor/model ownership. Former flat
 robot configuration modules and historical selector aliases have been removed.
-The stock Panda hand is the sole official Panda preset; Panda/PGI assemblies
-belong to the examples and benchmark fixtures that use them. Selectors use exact
-registered IDs such as ``FrankaPanda``, ``URRobot``, or ``ur5``.
+Use ``Franka`` for FR3 and Panda assemblies. The compatibility ID
+``FrankaPanda`` selects a bare FR3. See :doc:`/resources/robot/franka/index`
+for the available combinations.
 Shared runtime fields remain documented on ``RobotCfg``; the class declarations
 below identify canonical imports without re-expanding inherited configuration
 fields or generated constructors.
@@ -930,3 +930,225 @@ for the published PBR archives and default control parts.
 .. autoclass:: embodichain.extensions.robots.x_humanoid.tianyi2_pro.assets.XHumanoidTianyi2Pro
 
 .. autoclass:: embodichain.extensions.robots.x_humanoid.tiangong3.assets.XHumanoidTiangong3
+
+
+Industrial and collaborative arms
+---------------------------------
+
+Each configuration exposes an ``arm`` control group and a numerical kinematic
+chain.
+
+.. py:class:: embodichain.extensions.robots.ABBIRB1200Cfg
+
+.. py:class:: embodichain.extensions.robots.abb.irb.ABBIRB1200Cfg
+
+   See :doc:`ABB IRB 1200-5/0.9 </resources/robot/abb/irb>` for the
+   ``ABBIRB1200`` preset and preview command.
+
+.. py:class:: embodichain.extensions.robots.ABBIRB2600Cfg
+
+.. py:class:: embodichain.extensions.robots.abb.irb.ABBIRB2600Cfg
+
+   See :doc:`ABB IRB 2600-12/1.65 </resources/robot/abb/irb>` for the
+   ``ABBIRB2600`` preset and preview command.
+
+.. py:class:: embodichain.extensions.robots.Diana7Cfg
+
+.. py:class:: embodichain.extensions.robots.agile_robots.diana7.Diana7Cfg
+
+   See :doc:`Agile Robots Diana 7 </resources/robot/agile_robots/diana7>` for the
+   ``Diana7`` preset and preview command.
+
+.. py:class:: embodichain.extensions.robots.AuboI5Cfg
+
+.. py:class:: embodichain.extensions.robots.aubo.i5.AuboI5Cfg
+
+   See :doc:`AUBO i5 </resources/robot/aubo/i5>` for the
+   ``AuboI5`` preset and preview command.
+
+.. py:class:: embodichain.extensions.robots.FanucM20iACfg
+
+.. py:class:: embodichain.extensions.robots.fanuc.arms.FanucM20iACfg
+
+   See :doc:`FANUC M-20iA </resources/robot/fanuc/arms>` for the
+   ``FanucM20iA`` preset and preview command.
+
+.. py:class:: embodichain.extensions.robots.FanucR2000iCCfg
+
+.. py:class:: embodichain.extensions.robots.fanuc.arms.FanucR2000iCCfg
+
+   See :doc:`FANUC R-2000iC/165F </resources/robot/fanuc/arms>` for the
+   ``FanucR2000iC`` preset and preview command.
+
+.. py:class:: embodichain.extensions.robots.HansE05Cfg
+
+.. py:class:: embodichain.extensions.robots.hans_robot.elfin.HansE05Cfg
+
+   See :doc:`Han's Robot Elfin E05 </resources/robot/hans_robot/elfin>` for the
+   ``HansE05`` preset and preview command.
+
+.. py:class:: embodichain.extensions.robots.HansE10Cfg
+
+.. py:class:: embodichain.extensions.robots.hans_robot.elfin.HansE10Cfg
+
+   See :doc:`Han's Robot Elfin E10 </resources/robot/hans_robot/elfin>` for the
+   ``HansE10`` preset and preview command.
+
+.. py:class:: embodichain.extensions.robots.KukaKR6R700Cfg
+
+.. py:class:: embodichain.extensions.robots.kuka.kr6.KukaKR6R700Cfg
+
+   See :doc:`KUKA KR 6 R700 sixx </resources/robot/kuka/kr6>` for the
+   ``KukaKR6R700`` preset and preview command.
+
+.. py:class:: embodichain.extensions.robots.KukaKR6R900Cfg
+
+.. py:class:: embodichain.extensions.robots.kuka.kr6.KukaKR6R900Cfg
+
+   See :doc:`KUKA KR 6 R900 sixx </resources/robot/kuka/kr6>` for the
+   ``KukaKR6R900`` preset and preview command.
+
+.. py:class:: embodichain.extensions.robots.RokaeSR3Cfg
+
+.. py:class:: embodichain.extensions.robots.rokae.sr.RokaeSR3Cfg
+
+   See :doc:`ROKAE SR3 </resources/robot/rokae/sr>` for the
+   ``RokaeSR3`` preset and preview command.
+
+.. py:class:: embodichain.extensions.robots.RokaeSR5Cfg
+
+.. py:class:: embodichain.extensions.robots.rokae.sr.RokaeSR5Cfg
+
+   See :doc:`ROKAE SR5 </resources/robot/rokae/sr>` for the
+   ``RokaeSR5`` preset and preview command.
+
+.. py:class:: embodichain.extensions.robots.MotomanGP7Cfg
+
+.. py:class:: embodichain.extensions.robots.yaskawa_motoman.gp.MotomanGP7Cfg
+
+   See :doc:`Yaskawa Motoman GP7 </resources/robot/yaskawa_motoman/gp>` for the
+   ``MotomanGP7`` preset and preview command.
+
+.. py:class:: embodichain.extensions.robots.MotomanGP12Cfg
+
+.. py:class:: embodichain.extensions.robots.yaskawa_motoman.gp.MotomanGP12Cfg
+
+   See :doc:`Yaskawa Motoman GP12 </resources/robot/yaskawa_motoman/gp>` for the
+   ``MotomanGP12`` preset and preview command.
+
+
+Humanoids and mobile bases
+--------------------------
+
+.. py:class:: embodichain.extensions.robots.UnitreeH1Cfg
+
+.. py:class:: embodichain.extensions.robots.unitree.h1.UnitreeH1Cfg
+
+   Load the 19-joint H1 with a fixed pelvis. For the floating-base H1-2, select
+   ``UnitreeH1_2``.
+   See :doc:`Unitree H1 </resources/robot/unitree/h1>` for the
+   ``UnitreeH1`` preset and preview command.
+
+.. py:class:: embodichain.extensions.robots.RainbowY1Cfg
+
+.. py:class:: embodichain.extensions.robots.rainbow_robotics.y1.RainbowY1Cfg
+
+   Control the torso, head, arms and grippers of the RB-Y1 with a fixed chassis.
+   See :doc:`Rainbow Robotics RB-Y1 </resources/robot/rainbow_robotics/y1>` for the
+   ``RainbowY1`` preset and preview command.
+
+.. py:class:: embodichain.extensions.robots.RidgeBackCfg
+
+.. py:class:: embodichain.extensions.robots.clearpath.ridgeback.RidgeBackCfg
+
+   Load the Ridgeback chassis as a root body. The source model has no actuated
+   wheels.
+   See :doc:`Clearpath Robotics Ridgeback </resources/robot/clearpath/ridgeback>` for the
+   ``RidgeBack`` preset and preview command.
+
+
+Standalone dexterous hands
+--------------------------
+
+Use the ``eef`` control group to command the fingers.
+
+.. py:class:: embodichain.extensions.robots.InspireHandCfg
+
+.. py:class:: embodichain.extensions.robots.inspire.hand.cfg.InspireHandCfg
+
+   Select the right hand by default or request the ``left`` variant. Each hand
+   exposes 12 independent commands.
+   See :doc:`INSPIRE Hand </resources/robot/inspire/hand>` for the
+   ``InspireHand`` preset and preview command.
+
+.. py:class:: embodichain.extensions.robots.LeapHandCfg
+
+.. py:class:: embodichain.extensions.robots.leap_hand.hand.LeapHandCfg
+
+   Load the 16-joint LEAP hand from the cube face-turn asset bundle.
+   See :doc:`LEAP Hand </resources/robot/leap_hand/hand>` for the
+   ``LeapHand`` preset and preview command.
+
+.. py:class:: embodichain.extensions.robots.ShadowHandCfg
+
+.. py:class:: embodichain.extensions.robots.shadow_robot.hand.ShadowHandCfg
+
+   Load the 24-joint Shadow Hand from the pen manipulation asset bundle.
+   See :doc:`Shadow Robot Dexterous Hand </resources/robot/shadow_robot/hand>` for the
+   ``ShadowHand`` preset and preview command.
+
+
+Joint-controlled parallel grippers
+----------------------------------
+
+Use the ``eef`` control group for joint commands. For calibrated jaw widths and
+mounting transforms, see :doc:`/resources/robot/parallel_jaw_grippers`.
+
+.. py:class:: embodichain.extensions.robots.AgxGripperCfg
+
+.. py:class:: embodichain.extensions.robots.agilex.agx_gripper.cfg.AgxGripperCfg
+
+   See :doc:`AgileX AGX Gripper </resources/robot/agilex/piper_x>` for the
+   ``AgxGripper`` preset and preview command.
+
+.. py:class:: embodichain.extensions.robots.CobotMagicV70Cfg
+
+.. py:class:: embodichain.extensions.robots.agilex.cobotmagic.gripper.v70.CobotMagicV70Cfg
+
+   See :doc:`AgileX CobotMagic V70 </resources/robot/agilex/cobotmagic_gripper>` for the
+   ``CobotMagicV70`` preset and preview command.
+
+.. py:class:: embodichain.extensions.robots.ChangingTekCTM2F110Cfg
+
+.. py:class:: embodichain.extensions.robots.changingtek.ctm2f110.cfg.ChangingTekCTM2F110Cfg
+
+   See :doc:`ChangingTek CTM2F110 </resources/robot/changingtek/ctm2f110>` for the
+   ``ZH_CTM2F110`` preset and preview command.
+
+.. py:class:: embodichain.extensions.robots.DHAG95Cfg
+
+.. py:class:: embodichain.extensions.robots.dh_robotics.ag95.cfg.DHAG95Cfg
+
+   See :doc:`DH-Robotics AG95 </resources/robot/dh_robotics/ag95>` for the
+   ``DH_AG95`` preset and preview command.
+
+.. py:class:: embodichain.extensions.robots.DHPGC14050Cfg
+
+.. py:class:: embodichain.extensions.robots.dh_robotics.pgc_140_50.cfg.DHPGC14050Cfg
+
+   See :doc:`DH-Robotics PGC-140-50 </resources/robot/dh_robotics/pgc_140_50>` for the
+   ``DH_PGC_140_50`` preset and preview command.
+
+.. py:class:: embodichain.extensions.robots.DHPGC14050MCfg
+
+.. py:class:: embodichain.extensions.robots.dh_robotics.pgc_140_50.cfg.DHPGC14050MCfg
+
+   See :doc:`DH-Robotics PGC-140-50-M </resources/robot/dh_robotics/pgc_140_50>` for the
+   ``DH_PGC_140_50_M`` preset and preview command.
+
+.. py:class:: embodichain.extensions.robots.WheelTecFA2FCfg
+
+.. py:class:: embodichain.extensions.robots.wheeltec.fa2f.cfg.WheelTecFA2FCfg
+
+   See :doc:`WHEELTEC FA2F </resources/robot/wheeltec/fa2f>` for the
+   ``WheelTecFA2F`` preset and preview command.

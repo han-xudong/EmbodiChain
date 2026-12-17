@@ -8,7 +8,7 @@ The core continues to own downloads, caches, generic configuration and runtime
 control. Host presets or embodiments own mounting transforms, prefixes, control
 group mappings and task-specific TCPs.
 
-For standalone preview IDs, see the [robot catalog](index.rst#end-effectors).
+For standalone preview IDs, see the {ref}`robot catalog <end-effector-assets>`.
 Use `embodichain preview-robot --robot` with a catalog ID and
 `embodichain data download --name` with an asset ID. For example,
 `RobotiqArg2F85` selects a preset from the shared `Robotiq` archive.
