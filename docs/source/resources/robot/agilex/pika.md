@@ -85,8 +85,7 @@ new Pika-specific W1 catalog variant.
 ## Ownership and provenance
 
 The download class lives in `extensions/src/embodichain/extensions/robots/agilex/pika/assets.py` and registers through the
-existing `embodichain.assets` catalog with category `eef`. This asset-only
-package does not introduce a standalone robot preset. Host assembly owns the
+existing `embodichain.assets` catalog with category `eef`. Host assembly owns the
 mounting transform, naming prefix, control-group mapping and task-specific TCP.
 
 The [asset provenance record](https://github.com/DexForce/EmbodiChain/blob/main/extensions/src/embodichain/extensions/robots/agilex/pika/README.md)

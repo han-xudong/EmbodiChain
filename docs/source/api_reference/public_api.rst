@@ -7229,6 +7229,33 @@ embodichain.extensions.robots
    TianjiMarvinGripperCfg
    RobotiqArg2F85Cfg
    RobotiqArg2F140Cfg
+   ABBIRB1200Cfg
+   ABBIRB2600Cfg
+   MotomanGP7Cfg
+   MotomanGP12Cfg
+   KukaKR6R700Cfg
+   KukaKR6R900Cfg
+   FanucM20iACfg
+   FanucR2000iCCfg
+   RokaeSR3Cfg
+   RokaeSR5Cfg
+   HansE05Cfg
+   HansE10Cfg
+   Diana7Cfg
+   AuboI5Cfg
+   RainbowY1Cfg
+   RidgeBackCfg
+   UnitreeH1Cfg
+   InspireHandCfg
+   LeapHandCfg
+   ShadowHandCfg
+   CobotMagicV70Cfg
+   AgxGripperCfg
+   DHAG95Cfg
+   DHPGC14050Cfg
+   DHPGC14050MCfg
+   WheelTecFA2FCfg
+   ChangingTekCTM2F110Cfg
 
 .. autoclass:: AgilexNeroCfg
    :members: from_dict, build_pk_serial_chain
@@ -7891,3 +7918,203 @@ different velocity and force control laws.
 
 .. autoclass:: DifferentiableHoverEnv
    :members:
+
+embodichain.extensions.robots.abb.irb
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. currentmodule:: embodichain.extensions.robots.abb.irb
+
+.. autoclass:: ABBIRB1200Cfg
+   :show-inheritance:
+
+.. autoclass:: ABBIRB2600Cfg
+   :show-inheritance:
+
+
+embodichain.extensions.robots.yaskawa_motoman.gp
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. currentmodule:: embodichain.extensions.robots.yaskawa_motoman.gp
+
+.. autoclass:: MotomanGP7Cfg
+   :show-inheritance:
+
+.. autoclass:: MotomanGP12Cfg
+   :show-inheritance:
+
+
+embodichain.extensions.robots.kuka.kr6
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. currentmodule:: embodichain.extensions.robots.kuka.kr6
+
+.. autoclass:: KukaKR6R700Cfg
+   :show-inheritance:
+
+.. autoclass:: KukaKR6R900Cfg
+   :show-inheritance:
+
+
+embodichain.extensions.robots.fanuc.arms
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. currentmodule:: embodichain.extensions.robots.fanuc.arms
+
+.. autoclass:: FanucM20iACfg
+   :show-inheritance:
+
+.. autoclass:: FanucR2000iCCfg
+   :show-inheritance:
+
+
+embodichain.extensions.robots.rokae.sr
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. currentmodule:: embodichain.extensions.robots.rokae.sr
+
+.. autoclass:: RokaeSR3Cfg
+   :show-inheritance:
+
+.. autoclass:: RokaeSR5Cfg
+   :show-inheritance:
+
+
+embodichain.extensions.robots.hans_robot.elfin
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. currentmodule:: embodichain.extensions.robots.hans_robot.elfin
+
+.. autoclass:: HansE05Cfg
+   :show-inheritance:
+
+.. autoclass:: HansE10Cfg
+   :show-inheritance:
+
+
+embodichain.extensions.robots.agile_robots.diana7
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. currentmodule:: embodichain.extensions.robots.agile_robots.diana7
+
+.. autoclass:: Diana7Cfg
+   :show-inheritance:
+
+
+embodichain.extensions.robots.aubo.i5
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. currentmodule:: embodichain.extensions.robots.aubo.i5
+
+.. autoclass:: AuboI5Cfg
+   :show-inheritance:
+
+
+embodichain.extensions.robots.rainbow_robotics.y1
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. currentmodule:: embodichain.extensions.robots.rainbow_robotics.y1
+
+.. autoclass:: RainbowY1Cfg
+   :show-inheritance:
+
+
+embodichain.extensions.robots.clearpath.ridgeback
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. currentmodule:: embodichain.extensions.robots.clearpath.ridgeback
+
+.. autoclass:: RidgeBackCfg
+   :show-inheritance:
+
+
+embodichain.extensions.robots.unitree.h1
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. currentmodule:: embodichain.extensions.robots.unitree.h1
+
+.. autoclass:: UnitreeH1Cfg
+   :show-inheritance:
+
+
+embodichain.extensions.robots.inspire.hand.cfg
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. currentmodule:: embodichain.extensions.robots.inspire.hand.cfg
+
+.. autoclass:: InspireHandCfg
+   :show-inheritance:
+
+
+embodichain.extensions.robots.leap_hand.hand
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. currentmodule:: embodichain.extensions.robots.leap_hand.hand
+
+.. autoclass:: LeapHandCfg
+   :show-inheritance:
+
+
+embodichain.extensions.robots.shadow_robot.hand
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. currentmodule:: embodichain.extensions.robots.shadow_robot.hand
+
+.. autoclass:: ShadowHandCfg
+   :show-inheritance:
+
+
+embodichain.extensions.robots.agilex.cobotmagic.gripper.v70
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. currentmodule:: embodichain.extensions.robots.agilex.cobotmagic.gripper.v70
+
+.. autoclass:: CobotMagicV70Cfg
+   :show-inheritance:
+
+
+embodichain.extensions.robots.agilex.agx_gripper.cfg
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. currentmodule:: embodichain.extensions.robots.agilex.agx_gripper.cfg
+
+.. autoclass:: AgxGripperCfg
+   :show-inheritance:
+
+
+embodichain.extensions.robots.dh_robotics.ag95.cfg
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. currentmodule:: embodichain.extensions.robots.dh_robotics.ag95.cfg
+
+.. autoclass:: DHAG95Cfg
+   :show-inheritance:
+
+
+embodichain.extensions.robots.dh_robotics.pgc_140_50.cfg
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. currentmodule:: embodichain.extensions.robots.dh_robotics.pgc_140_50.cfg
+
+.. autoclass:: DHPGC14050Cfg
+   :show-inheritance:
+
+.. autoclass:: DHPGC14050MCfg
+   :show-inheritance:
+
+
+embodichain.extensions.robots.wheeltec.fa2f.cfg
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. currentmodule:: embodichain.extensions.robots.wheeltec.fa2f.cfg
+
+.. autoclass:: WheelTecFA2FCfg
+   :show-inheritance:
+
+
+embodichain.extensions.robots.changingtek.ctm2f110.cfg
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. currentmodule:: embodichain.extensions.robots.changingtek.ctm2f110.cfg
+
+.. autoclass:: ChangingTekCTM2F110Cfg
+   :show-inheritance:

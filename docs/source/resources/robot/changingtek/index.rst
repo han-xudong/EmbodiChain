@@ -1,21 +1,17 @@
 ChangingTek
 ===========
 
-Model-owned assets and any standalone configurations live under
-``embodichain.extensions.robots.changingtek``. Asset availability does not imply a
-standalone robot preset or a grasping capability.
-
 .. list-table::
    :class: robot-catalog
    :header-rows: 1
-   :widths: 30 25 45
+   :widths: 30 32 38
 
-   * - Model / asset
-     - Interface
-     - Coverage
+   * - Model
+     - Catalog ID
+     - Configuration class
    * - :doc:`CTM2F110 <ctm2f110>`
-     - ``Asset class``
-     - Source gripper asset; historical ID ZH_CTM2F110.
+     - ``ZH_CTM2F110``
+     - ``ChangingTekCTM2F110Cfg``
 
 .. toctree::
    :maxdepth: 1

@@ -1,21 +1,20 @@
 INSPIRE ROBOTS
 ==============
 
-Model-owned assets and any standalone configurations live under
-``embodichain.extensions.robots.inspire``. Asset availability does not imply a
-standalone robot preset or a grasping capability.
-
 .. list-table::
    :class: robot-catalog
    :header-rows: 1
-   :widths: 30 25 45
+   :widths: 30 32 38
 
-   * - Model / asset
-     - Interface
-     - Coverage
-   * - :doc:`Hand assets <hand>`
-     - ``Asset class``
-     - Left/right source hands; exact RH56BFX CAD match unverified.
+   * - Model
+     - Catalog ID
+     - Configuration class
+   * - :doc:`INSPIRE Hand <hand>`
+     - ``InspireHand``
+     - ``InspireHandCfg``
+
+Both left and right hands are available. The exact RH56BFX CAD revision
+has not been verified.
 
 .. toctree::
    :maxdepth: 1

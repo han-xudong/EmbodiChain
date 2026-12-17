@@ -1,4 +1,4 @@
-# INSPIRE hand assets
+# INSPIRE Hand
 
 The existing asset reference cites INSPIRE ROBOTS RH56BFX. Exact matching of the packaged left/right CAD revision to that SKU is unverified, so the Python namespace remains the asset-family name `inspire.hand`.
 
@@ -50,8 +50,7 @@ captions above.
 ## Ownership and provenance
 
 The download class lives in `extensions/src/embodichain/extensions/robots/inspire/hand/assets.py` and registers through the
-existing `embodichain.assets` catalog with category `eef`. This asset-only
-package does not introduce a standalone robot preset. Host assembly owns the
+existing `embodichain.assets` catalog with category `eef`. Host assembly owns the
 mounting transform, naming prefix, control-group mapping and task-specific TCP.
 
 The [asset provenance record](https://github.com/DexForce/EmbodiChain/blob/main/extensions/src/embodichain/extensions/robots/inspire/hand/README.md)
@@ -59,3 +58,11 @@ separately records manufacturer affiliation, model matching, asset production,
 archive distribution, modifications and license status. Missing upstream or
 license evidence stays explicitly unverified. The Python implementation's
 Apache header is not an asset license statement.
+
+## Standalone preset
+
+Use `embodichain preview-robot --robot InspireHand --variant left --viser`
+or select `right`, the default. The standalone preset preserves the 12 active
+joints of the selected URDF and starts them at zero clamped to their native
+position limits. The `eef` group supports joint position commands. The archive
+provides no standalone finger IK or retargeting strategy.

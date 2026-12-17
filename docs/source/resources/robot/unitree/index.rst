@@ -7,29 +7,33 @@ Robot configurations for Unitree live in the
 .. list-table::
    :class: robot-catalog
    :header-rows: 1
-   :widths: 24 25 51
+   :widths: 30 32 38
 
-   * - Robot
+   * - Model
+     - Catalog ID
      - Configuration class
-     - Current coverage
-   * - :doc:`Unitree G1 <g1>`
+   * - :doc:`G1 <g1>`
+     - ``UnitreeG1``
      - ``UnitreeG1Cfg``
-     - Twenty-nine-joint humanoid with its standing pose and simulation PD defaults.
-   * - :doc:`Unitree Go1 <go1>`
-     - ``UnitreeGo1Cfg``
-     - Twelve-joint floating-base quadruped with simulation PD defaults.
-   * - :doc:`Unitree Go2 <go2>`
-     - ``UnitreeGo2Cfg``
-     - Twelve-joint floating-base quadruped with simulation PD defaults.
-   * - :doc:`Unitree H1_2 <h1_2>`
+   * - :doc:`H1 <h1>`
+     - ``UnitreeH1``
+     - ``UnitreeH1Cfg``
+   * - :doc:`H1-2 <h1_2>`
+     - ``UnitreeH1_2``
      - ``UnitreeH12Cfg``
-     - Twenty-seven-joint humanoid with its standing pose and simulation PD defaults.
+   * - :doc:`Go1 <go1>`
+     - ``UnitreeGo1``
+     - ``UnitreeGo1Cfg``
+   * - :doc:`Go2 <go2>`
+     - ``UnitreeGo2``
+     - ``UnitreeGo2Cfg``
 
 .. toctree::
    :maxdepth: 1
    :hidden:
 
    g1
+   h1
+   h1_2
    go1
    go2
-   h1_2

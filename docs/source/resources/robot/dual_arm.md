@@ -95,9 +95,9 @@ cfg = DualArmRobotCfg.from_dict(
 | `dual_part` | Whether to emit the concatenated `dual_arm` control part. Default: `True`. |
 
 `embodichain list-robot` advertises the six UR bases and `FrankaPanda` under
-`DualArmRobot`. The default `ur10` pair has 12 independent control DOFs. A Panda
-pair has 16, including one independent gripper command per side, plus two mimic
-followers. The overlapping `dual_arm` group counts the arm joints once.
+`DualArmRobot`. The default `ur10` pair has 12 independent control DOFs. A pair of
+`FrankaPanda` presets has 14, with seven joints per bare FR3 arm. Use an
+explicit [hand assembly](franka/panda.md) for gripper control. The overlapping `dual_arm` group counts the arm joints once.
 
 ## Derived Control Parts
 

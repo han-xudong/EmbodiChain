@@ -19,6 +19,7 @@
 from __future__ import annotations
 
 from copy import deepcopy
+from collections.abc import Callable
 import hashlib
 import json
 from pathlib import Path
@@ -52,6 +53,7 @@ def materialize_urdf_subtree(
     root_link: str,
     *,
     mesh_paths: dict[str, str | Path] | None = None,
+    edit: Callable[[ET.Element], None] | None = None,
 ) -> Path:
     """Cache an exact authored subtree, retaining geometry, inertia and mimics.
 
@@ -59,6 +61,7 @@ def materialize_urdf_subtree(
         path: Existing source URDF.
         root_link: Exact native root of the subtree to retain.
         mesh_paths: Explicit resource corrections for a known source archive.
+        edit: Optional model-owned corrections applied to the in-memory derivative.
 
     Returns:
         Derived URDF beside a source/derivative hash report in the data cache.
@@ -91,6 +94,8 @@ def materialize_urdf_subtree(
     root = result.find(f"./link[@name='{root_link}']")
     result.remove(root)
     result.insert(0, root)
+    if edit is not None:
+        edit(result)
     for mesh in result.findall(".//mesh"):
         filename = mesh.get("filename")
         target = (mesh_paths or {}).get(filename, source.parent / filename)

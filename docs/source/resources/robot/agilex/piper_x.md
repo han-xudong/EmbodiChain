@@ -31,6 +31,14 @@ cfg = AgilexPiperXCfg.from_dict({})
 
 ## AGX two-finger gripper
 
+`AgxGripper` (`AgxGripperCfg`) exposes the
+`eef` group with `open` and `grasp` joint commands. Contact geometry and
+opening width require [separate calibration](../parallel_jaw_grippers.md#joint-space-presets).
+
+```bash
+embodichain preview-robot --robot AgxGripper --viser
+```
+
 Download the `AgxGripper` asset separately with
 `embodichain data download --name AgxGripper`. Its portable URDF is
 `AgxGripper/agx_gripper.urdf`, rooted at `gripper_base`. The active

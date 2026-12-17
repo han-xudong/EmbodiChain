@@ -1,20 +1,20 @@
 Tianji
 ======
 
-Official Tianji robot configurations live in the
-``embodichain.extensions.robots.tianji`` manufacturer namespace.
-
 .. list-table::
    :class: robot-catalog
    :header-rows: 1
-   :widths: 24 25 51
+   :widths: 30 32 38
 
-   * - Robot
+   * - Model
+     - Catalog ID
      - Configuration class
-     - Current coverage
-   * - :doc:`Tianji Marvin <marvin>`
+   * - :doc:`Marvin <marvin>`
+     - ``TianjiMarvin``
      - ``TianjiMarvinCfg``
-     - Dual 7-DOF arms with optional parallel-jaw grippers.
+   * - :doc:`Marvin gripper <marvin_gripper>`
+     - ``TianjiMarvinGripper``
+     - ``TianjiMarvinGripperCfg``
 
 .. toctree::
    :maxdepth: 1

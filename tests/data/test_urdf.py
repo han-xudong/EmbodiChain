@@ -20,6 +20,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+from pathlib import Path
 import xml.etree.ElementTree as ET
 
 import pytest
@@ -62,3 +63,26 @@ def test_subtree_cache_separates_provenance_and_detects_tampering(
     copied.write_text("modified")
     with pytest.raises(ValueError, match="Cached URDF derivative was modified"):
         materialize_urdf_subtree(relocated, "hand")
+
+
+def test_model_edit_creates_distinct_derivative_and_preserves_source(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    import embodichain.data.constants as constants
+
+    monkeypatch.setattr(
+        constants, "EMBODICHAIN_DEFAULT_DATA_ROOT", str(tmp_path / "cache")
+    )
+    source = tmp_path / "arm.urdf"
+    original = '<robot name="published"><link name="base" /></robot>'
+    source.write_text(original)
+
+    def edit(document: ET.Element) -> None:
+        document.set("version", "1.0")
+
+    unchanged = materialize_urdf_subtree(source, "base")
+    edited = materialize_urdf_subtree(source, "base", edit=edit)
+    assert unchanged != edited
+    assert ET.parse(edited).getroot().get("version") == "1.0"
+    assert materialize_urdf_subtree(source, "base", edit=edit) == edited
+    assert source.read_text() == original

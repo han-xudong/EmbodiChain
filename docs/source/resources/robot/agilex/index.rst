@@ -1,36 +1,45 @@
 AgileX
 ======
 
-Official AgileX robot configurations live in the
-``embodichain.extensions.robots.agilex`` manufacturer namespace.
-
 .. list-table::
    :class: robot-catalog
    :header-rows: 1
-   :widths: 24 25 51
+   :widths: 30 32 38
 
-   * - Robot
+   * - Model
+     - Catalog ID
      - Configuration class
-     - Current coverage
-   * - :doc:`Pika Gripper <pika>`
-     - Asset class
-     - Standalone tool asset for host-owned mounting and control configuration.
-   * - :doc:`CobotMagic <cobotmagic>`
-     - ``CobotMagicCfg``
-     - Fixed-base dual arms and grippers for bimanual tasks.
-   * - :doc:`PiPER-X <piper_x>`
-     - ``AgilexPiperXCfg``
-     - Six-axis bare arm and an explicit AGX gripper assembly.
    * - :doc:`Nero <nero>`
+     - ``AgilexNero``
      - ``AgilexNeroCfg``
-     - Seven-axis bare arm with a tool mounting flange.
+   * - :doc:`PiPER-X <piper_x>`
+     - ``AgilexPiperX``
+     - ``AgilexPiperXCfg``
+   * - :doc:`CobotMagic <cobotmagic>`
+     - ``CobotMagic``
+     - ``CobotMagicCfg``
+   * - :doc:`AGX Gripper <piper_x>`
+     - ``AgxGripper``
+     - ``AgxGripperCfg``
+   * - :doc:`CobotMagic V70 <cobotmagic_gripper>`
+     - ``CobotMagicV70``
+     - ``CobotMagicV70Cfg``
+   * - :doc:`CobotMagic V100 <cobotmagic_gripper>`
+     - ``CobotMagicV100Gripper``
+     - ``CobotMagicV100GripperCfg``
+   * - :doc:`Pika Gripper <pika>`
+     - ``PikaGripper``
+     - ``PikaGripperCfg``
+
+The default CobotMagic setup uses two V100 grippers. The V70 is available
+separately. See the PiPER-X page for AGX installation details.
 
 .. toctree::
    :maxdepth: 1
    :hidden:
 
-   cobotmagic
-   pika
-   cobotmagic_gripper
-   piper_x
    nero
+   piper_x
+   cobotmagic
+   cobotmagic_gripper
+   pika

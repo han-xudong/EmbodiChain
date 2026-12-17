@@ -21,7 +21,9 @@ Each configuration owns the simulation asset, floating base, default standing
 pose, `locomotion` control group and effective PD drive defaults previously
 defined by its flat-velocity task. The same model configuration serves Default
 and Newton deployments. G1 and H1_2 identify the specific bundled models above;
-they do not select other hardware revisions implicitly.
+they do not select other hardware revisions implicitly. The first-generation
+[Unitree H1](unitree/h1.md) uses a fixed pelvis and separate native USD control
+groups. It does not use these floating-base defaults.
 
 Task YAML selects `robot.class_type` and may override `joint_drive_props`.
 Tasks continue to own action scaling, observation layout, commands, rewards,

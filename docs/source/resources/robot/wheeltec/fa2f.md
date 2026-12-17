@@ -1,4 +1,4 @@
-# WHEELTEC FA2F asset
+# WHEELTEC FA2F
 
 WHEELTEC brand affiliation is recorded, but an official product model corresponding to the asset identifier FA2F has not been verified. Here `fa2f` names the existing asset, not a confirmed commercial SKU.
 
@@ -17,6 +17,16 @@ recorded per image. See [EEF rendering conventions](../end_effectors.md#rendered
 This page's illustrations enable tone mapping and use emission intensity 20
 with quarter-intensity studio lights to retain white-part detail. Source
 materials are preserved; the exact settings are recorded in each manifest.
+
+## Standalone preview
+
+`WheelTecFA2F` (`WheelTecFA2FCfg`) exposes the
+`eef` group with `open` and `grasp` joint commands. Contact geometry and
+opening width require [separate calibration](../parallel_jaw_grippers.md#joint-space-presets).
+
+```bash
+embodichain preview-robot --robot WheelTecFA2F --viser
+```
 
 ## Resolve and preview
 
@@ -47,8 +57,7 @@ captions above.
 ## Ownership and provenance
 
 The download class lives in `extensions/src/embodichain/extensions/robots/wheeltec/fa2f/assets.py` and registers through the
-existing `embodichain.assets` catalog with category `eef`. This asset-only
-package does not introduce a standalone robot preset. Host assembly owns the
+existing `embodichain.assets` catalog with category `eef`. Host assembly owns the
 mounting transform, naming prefix, control-group mapping and task-specific TCP.
 
 The [asset provenance record](https://github.com/DexForce/EmbodiChain/blob/main/extensions/src/embodichain/extensions/robots/wheeltec/fa2f/README.md)

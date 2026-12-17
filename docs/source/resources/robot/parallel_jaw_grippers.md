@@ -8,6 +8,8 @@ defaults back both Cfg construction and static catalog resolution.
 They are registered in the existing `embodichain.robots` catalog and can be
 previewed independently with `embodichain preview-robot --robot DHPGI14080`.
 
+## Grippers with contact geometry
+
 | Catalog ID | Native source |
 |---|---|
 | `FrankaPandaHand` | Pinned FR3/Panda Hand subtree |
@@ -22,6 +24,28 @@ previewed independently with `embodichain preview-robot --robot DHPGI14080`.
 simulation drive defaults are presets, not manufacturer actuator calibration.
 Embedded hands are materialized as content-addressed source subtrees only when
 used independently; original assets are retained and derivatives record hashes.
+
+## Joint-space presets
+
+These presets expose standalone preview and native open/close joint commands.
+They preserve the URDF mimic relationships. The default TCP is the native
+mount frame. Opening width, contact geometry and grasp generators require a
+separate calibration.
+
+| Catalog ID | Native source | Independent + mimic joints |
+| --- | --- | --- |
+| `CobotMagicV70` | CobotMagic V70 gripper | 1 + 1 |
+| `AgxGripper` | AgileX AGX Gripper | 1 + 2 |
+| `DH_AG95` | DH-Robotics AG-95 | 1 + 5 |
+| `DH_PGC_140_50` | DH-Robotics PGC-140-50 | 1 + 1 |
+| `DH_PGC_140_50_M` | DH-Robotics PGC-140-50-M | 1 + 1 |
+| `WheelTecFA2F` | WHEELTEC FA2F | 1 + 1 |
+| `ZH_CTM2F110` | ChangingTek CTM2F110 | 2 + 4 |
+
+```bash
+embodichain preview-robot --robot CobotMagicV70 --viser
+embodichain preview-robot --robot DH_AG95 --viser
+```
 
 ## Embodiment binding
 
@@ -58,8 +82,8 @@ integrations cannot replace hardware, native commands or calibration.
 
 ## TCP and asset validation
 
-The hand supplies `default_root_from_tcp` and a separate
-`root_from_contact_frame`. A binding may explicitly replace `root_from_tcp` or
+A calibrated hand supplies `default_root_from_tcp` and a separate
+`root_from_contact_frame`. Joint-space presets have no contact frame. A binding may explicitly replace `root_from_tcp` or
 `root_from_contact_frame`. Authors do not need to duplicate solver TCP values:
 
 ```text

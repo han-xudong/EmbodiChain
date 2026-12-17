@@ -8,6 +8,12 @@ The core continues to own downloads, caches, generic configuration and runtime
 control. Host presets or embodiments own mounting transforms, prefixes, control
 group mappings and task-specific TCPs.
 
+For standalone preview IDs, see the [robot catalog](index.rst#end-effectors).
+Use `embodichain preview-robot --robot` with a catalog ID and
+`embodichain data download --name` with an asset ID. For example,
+`RobotiqArg2F85` selects a preset from the shared `Robotiq` archive.
+The separately distributed `Robotiq2F85` archive has a different cache key.
+
 ## Canonical asset imports
 
 The previous `embodichain.data.assets.eef_assets` module and its aggregate
@@ -34,7 +40,7 @@ asset ID. No compatibility forwarding module is provided.
 | `RoboPartyRPHand` | `embodichain.extensions.robots.roboparty.rp_hand.assets` | [RP Hand](roboparty/rp_hand.md) |
 
 The existing asset IDs, class names, archive URLs, checksum validation and cache
-prefixes are preserved. All entries remain in the `eef` data category and use
+prefixes are preserved. The entries in this table belong to the `eef` data category and use
 the existing `embodichain.assets` entry point. Pika retains its configured mirror
 and official Hub fallback order. Catalog discovery does not construct datasets.
 
@@ -89,10 +95,26 @@ existing configuration interface remain W1-owned. See [Revo 1](brainco/revo1.md)
 for variants, commands and physical defaults, and [W1](dexforce/w1.md) for the
 host assembly.
 
-The remaining asset-only packages expose download assets rather than `RobotCfg`
-classes. Resolve their URDFs and configure their host assembly explicitly. A
-control group named `eef` does not turn a dexterous hand into a parallel gripper
-or imply an open/close service, finger IK, retargeting or grasping strategy.
+The following hands are also available as standalone robot presets. The
+LEAP and Shadow presets share [task archives](../task/manipulation/dexterous.md)
+with their environments. Use `embodichain data list --category task` to find them.
+
+| Catalog ID | Configuration | Independent joints | Source |
+| --- | --- | --- | --- |
+| `InspireHand` | `InspireHandCfg` | 12 | [Left/right URDFs](inspire/hand.md) |
+| `LeapHand` | `LeapHandCfg` | 16 | [Right-hand USD](leap_hand/hand.md) |
+| `ShadowHand` | `ShadowHandCfg` | 24 | [Pen-task hand USD](shadow_robot/hand.md) |
+
+```bash
+embodichain preview-robot --robot InspireHand --variant left --viser
+embodichain preview-robot --robot LeapHand --viser
+embodichain preview-robot --robot ShadowHand --viser
+```
+
+These dexterous-hand presets expose native joint control through `eef`.
+For the standalone parallel-jaw models and their open/close commands, see
+[Parallel-jaw grippers](parallel_jaw_grippers.md). Archives with no standalone
+preset can still be loaded through `get_data_path()` and an explicit assembly.
 
 ## Rendered illustrations
 

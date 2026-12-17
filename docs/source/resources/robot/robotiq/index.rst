@@ -1,30 +1,29 @@
 Robotiq
 ========
 
-Model-owned assets and any standalone configurations live under
-``embodichain.extensions.robots.robotiq``. Asset availability does not imply a
-standalone robot preset or a grasping capability.
-
 .. list-table::
    :class: robot-catalog
    :header-rows: 1
-   :widths: 30 25 45
+   :widths: 30 32 38
 
-   * - Model / asset
-     - Interface
-     - Coverage
-   * - :doc:`Shared 2F archive <assets>`
-     - ``Asset class``
-     - Separate 85 mm and 140 mm source models.
-   * - :doc:`2F-85 standalone archive <robotiq_2f85>`
-     - ``Asset class``
-     - Independent archive/cache from shared 2F models.
+   * - Model
+     - Catalog ID
+     - Configuration class
+   * - :doc:`ARG2F-85 <arg2f85>`
+     - ``RobotiqArg2F85``
+     - ``RobotiqArg2F85Cfg``
+   * - :doc:`ARG2F-140 <arg2f140>`
+     - ``RobotiqArg2F140``
+     - ``RobotiqArg2F140Cfg``
+
+Both presets use the :doc:`shared 2F archive <assets>`. The separate
+:doc:`2F-85 archive <robotiq_2f85>` has its own asset ID and cache.
 
 .. toctree::
    :maxdepth: 1
    :hidden:
 
-   assets
-   robotiq_2f85
    arg2f85
    arg2f140
+   assets
+   robotiq_2f85

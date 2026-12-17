@@ -153,6 +153,11 @@ followers, in resolved order. Hand root and solver end must connect through
 fixed joints; TCP stays fixed during hand actuation. An opposite-arm TCP is not
 a hand reference. Calibration comes from model descriptions and explicit binding.
 
+Catalog parallel-jaw presets can provide native joint commands before grasp
+calibration. Those descriptions leave both opening bounds and the contact frame
+unset and declare no grasp generators. A grasp-generator declaration still
+requires the complete contact geometry.
+
 In `utility/gripper_geometry.py`, `GripperOpeningCalibration.from_gripper` loads
 the inverse gap table for a catalog hand or configuration. A miss prepares
 the hand in a separate process so DexSim leaves the caller's renderer unchanged.

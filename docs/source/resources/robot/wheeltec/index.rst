@@ -1,21 +1,19 @@
 WHEELTEC
 ========
 
-Model-owned assets and any standalone configurations live under
-``embodichain.extensions.robots.wheeltec``. Asset availability does not imply a
-standalone robot preset or a grasping capability.
-
 .. list-table::
    :class: robot-catalog
    :header-rows: 1
-   :widths: 30 25 45
+   :widths: 30 32 38
 
-   * - Model / asset
-     - Interface
-     - Coverage
-   * - :doc:`FA2F asset <fa2f>`
-     - ``Asset class``
-     - Brand known; official model identity unverified.
+   * - Model
+     - Catalog ID
+     - Configuration class
+   * - :doc:`FA2F <fa2f>`
+     - ``WheelTecFA2F``
+     - ``WheelTecFA2FCfg``
+
+FA2F is the archive identifier. The commercial model name remains unverified.
 
 .. toctree::
    :maxdepth: 1

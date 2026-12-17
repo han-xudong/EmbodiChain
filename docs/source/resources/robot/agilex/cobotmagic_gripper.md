@@ -1,6 +1,16 @@
-# CobotMagicV100Gripper
+# CobotMagic V70 and V100 grippers
 
-## Standalone hand configuration
+## V70
+
+`CobotMagicV70` (`CobotMagicV70Cfg`) exposes the
+`eef` group with `open` and `grasp` joint commands. Contact geometry and
+opening width require [separate calibration](../parallel_jaw_grippers.md#joint-space-presets).
+
+```bash
+embodichain preview-robot --robot CobotMagicV70 --viser
+```
+
+## V100
 
 `CobotMagicV100GripperCfg` is a `ParallelJawGripperCfg` registered as `CobotMagicV100Gripper`.
 It exposes the native finger joints in `eef`, including source mimic followers,

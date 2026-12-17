@@ -25,6 +25,12 @@ This page's illustrations enable tone mapping and use emission intensity 20
 with quarter-intensity studio lights to retain white-part detail. Source
 materials are preserved; the exact settings are recorded in each manifest.
 
+## Standalone presets
+
+Use [RobotiqArg2F85](arg2f85.md) or [RobotiqArg2F140](arg2f140.md)
+to preview the two grippers from this archive. The separate
+[2F-85 archive](robotiq_2f85.md) has its own asset ID.
+
 ## Resolve and preview
 
 Canonical download-class import:
@@ -54,8 +60,7 @@ captions above.
 ## Ownership and provenance
 
 The download class lives in `extensions/src/embodichain/extensions/robots/robotiq/assets.py` and registers through the
-existing `embodichain.assets` catalog with category `eef`. This asset-only
-package does not introduce a standalone robot preset. Host assembly owns the
+existing `embodichain.assets` catalog with category `eef`. Host assembly owns the
 mounting transform, naming prefix, control-group mapping and task-specific TCP.
 
 The [asset provenance record](https://github.com/DexForce/EmbodiChain/blob/main/extensions/src/embodichain/extensions/robots/robotiq/README.md)
